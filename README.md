@@ -29,10 +29,10 @@ Lista das funcionalidades que foram efetivamente implementadas no projeto:
 - [ ] Ligação à base de dados com PHP (PDO)
 - [ ] Listagem de computadores por sala
 - [ ] Visualização das características técnicas de cada computador
-- [ ] Consulta do software instalado
+- [ ] Consulta do software instalado(dentro da sala)
 - [ ] Página de detalhe por computador
-- [ ] Pesquisa por nome de computador
-- [ ] Pesquisa por software
+- [ ] Pesquisa por nome de computador(dentro da sala)
+- [ ] Pesquisa por software(dentro da sala)
 - [ ] Organização do dashboard
 - [ ] Melhorias visuais no interface (cores, layout, ícones)
 - [ ] Outras funcionalidades (especificar):
