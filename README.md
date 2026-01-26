@@ -26,16 +26,16 @@ Descrição sucinta da estrutura do projeto, por exemplo:
 ## ⚙️ Funcionalidades Desenvolvidas
 Lista das funcionalidades que foram efetivamente implementadas no projeto:
 
-- [ ] Ligação à base de dados com PHP (PDO)
-- [ ] Listagem de computadores por sala
-- [ ] Visualização das características técnicas de cada computador
-- [ ] Consulta do software instalado
-- [ ] Página de detalhe por computador
-- [ ] Pesquisa por nome de computador
-- [ ] Pesquisa por software
+- [x] Ligação à base de dados com PHP (PDO)
+- [x] Listagem de computadores por sala
+- [x] Visualização das características técnicas de cada computador
+- [x] Consulta do software instalado
+- [x] Página de detalhe por computador
+- [x] Pesquisa por nome de computador
+- [x] Pesquisa por software
 - [ ] Organização do dashboard
-- [ ] Melhorias visuais no interface (cores, layout, ícones)
-- [ ] Outras funcionalidades (especificar):
+- [x] Melhorias visuais no interface (cores, layout, ícones)
+- [x] Outras funcionalidades (especificar):
 
 ---
 
