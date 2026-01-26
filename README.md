@@ -43,8 +43,6 @@ Lista das funcionalidades que foram efetivamente implementadas no projeto:
 Nesta secção descrevo de forma clara como utilizei Inteligência Artificial no desenvolvimento do projeto.
 
 ### 🔹 Onde utilizei IA
-(Exemplos – apagar os que não se aplicam e acrescentar outros)
-
 - Apoio na escrita ou correção de código PHP  
 - Sugestões para queries SQL  
 - Ajuda na estruturação da base de dados  
@@ -54,7 +52,6 @@ Nesta secção descrevo de forma clara como utilizei Inteligência Artificial no
 - Resolução de erros ou problemas técnicos  
 
 ### 🔹 Como utilizei a IA
-Descrição breve do tipo de apoio recebido, por exemplo:
 - A IA sugeriu exemplos de código que foram adaptados;
 - Ajudou a compreender erros e respetivas correções;
 - Sugeriu melhorias visuais ou estruturais.
@@ -62,7 +59,6 @@ Descrição breve do tipo de apoio recebido, por exemplo:
 ---
 
 ## ✍️ Trabalho Desenvolvido Manualmente
-Descrição das partes do projeto que foram desenvolvidas diretamente pelo aluno, por exemplo:
 - Adaptação e personalização do código;
 - Implementação final das funcionalidades;
 - Decisões de organização do projeto;
@@ -76,7 +72,6 @@ Descrição das partes do projeto que foram desenvolvidas diretamente pelo aluno
 ---
 
 ## 📚 Aprendizagens Realizadas
-Reflexão sobre o que foi aprendido com este trabalho, por exemplo:
 - Ligação entre PHP e base de dados;
 - Organização de um projeto web;
 - Utilização consciente da Inteligência Artificial;
