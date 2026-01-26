@@ -83,6 +83,6 @@ Reflexão sobre o que foi aprendido com este trabalho, por exemplo:
 
 ---
 
-## 📚 Regidtro do Github
+## 📚 Registro do Github
 
 Url: https://a14628-oficina.infinityfree.me/m6-inventario/index.php?i=1
