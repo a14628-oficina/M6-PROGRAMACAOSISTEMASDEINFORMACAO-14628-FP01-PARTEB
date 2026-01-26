@@ -71,7 +71,7 @@ Descrição das partes do projeto que foram desenvolvidas diretamente pelo aluno
 ---
 
 ## 🚧 Dificuldades Encontradas
-Descrição das principais dificuldades técnicas ou conceptuais encontradas durante o desenvolvimento do projeto.
+-Tive dificuldades na parte de entender as novas variaveis.
 
 ---
 
@@ -80,4 +80,9 @@ Reflexão sobre o que foi aprendido com este trabalho, por exemplo:
 - Ligação entre PHP e base de dados;
 - Organização de um projeto web;
 - Utilização consciente da Inteligência Artificial;
-- Importância da documentação do código.
+
+---
+
+## 📚 Regidtro do Github
+
+Url: https://a14628-oficina.infinityfree.me/m6-inventario/index.php?i=1
